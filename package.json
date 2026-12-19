@@ -21,9 +21,9 @@
     "shacl-engine": "1.1.2"
   },
   "devDependencies": {
-    "@types/n3": "1.26.4",
-    "@types/node": "24.19.0",
-    "prettier": "3.9.9",
+    "@types/n3": "1.26.6",
+    "@types/node": "26.6.12",
+    "prettier": "3.10.3",
     "typescript": "7.0.2"
   },
   "bin": {
