@@ -18,7 +18,7 @@
     "effect": "3.22.2",
     "n3": "2.13.12",
     "rdf-canonize": "5.0.0",
-    "shacl-engine": "1.1.2"
+    "shacl-engine": "1.1.7"
   },
   "devDependencies": {
     "@types/n3": "1.26.4",
